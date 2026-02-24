@@ -1,0 +1,82 @@
+<!-- In this lesson we are learning that "grid" with css is more useful against "div". Div gives some problems in the future -->
+ <!-- I can se a "grid" like a matrix, I think -->
+
+
+<!DOCTYPE html>
+
+<head>
+    
+    <title>Learning CSS GRID</title>
+</head>
+
+<!-- We make with the "padding-bottom: 1000px" the page longer -->
+<body style="padding-bottom: 1000px;">
+    <!-- What can we see with grid, instead of inline-block and other stuff, is that is not suplimentary space between our blocks -->
+    <div style="
+        display: grid;
+        grid-template-columns: 100px 100px;">
+        <!-- "Style" atribute - here we can use css code directly. We don't really use it, because is not efective, but for this example works. -->
+        <div style="background-color: aqua;">div 1</div>
+        <!-- Another thing that is helpful with grid is that if we add "<p>text</p>", we can see that the 2two divs are still perfectly allign -->
+        <div style="background-color: lightcoral;">div 2 <p>text</p></div>
+    </div>
+
+    <div style="
+    margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 100px 200px;">
+        <!-- "Style" atribute - here we can use css code directly. We don't really use it, because is not efective, but for this example works. -->
+        <div style="background-color: aqua;">100px</div>
+        <!-- Another thing that is helpful with grid is that if we add "<p>text</p>", we can see that the 2two divs are still perfectly allign -->
+        <div style="background-color: lightcoral;">200px<p>text</p></div>
+        <div style="background-color: aqua;">300px</div>
+        <!-- We can see in this situasion, when we add the 4-th div but we have only 3 columns (at "grid-template-columns"), that the next div it's going on the next line, creating a new road -->
+        <div style="background-color: lightcoral;">200px</div>
+
+    </div>
+
+
+    <div style="
+    margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 1fr;">
+            <!-- "1fr" means that the div is takeing the remaining space that we have -->
+
+        <div style="background-color: aqua;">100px</div>
+        <div style="background-color: lightcoral;">1fr</div>
+
+    </div>
+
+
+        <div style="
+    margin-top: 30px;
+        display: grid;
+        grid-template-columns: 100px 1fr 2fr;">
+        <!-- Before when we had 1fr 1fr, they took the remaining space equaly. But in our case, 2fr is takeing a bigger procentage than 1fr -->
+        <div style="background-color: aqua;">100px</div>
+        <div style="background-color: lightcoral;">1fr</div>
+        <div style="background-color: aqua;">2fr</div>
+
+          </div>
+  
+
+         <div style="
+    margin-top: 30px;
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 20px; 
+        row-gap: 40px;
+        ">
+        <div style="background-color: aqua; height: 200px;">1fr</div>
+        <div style="background-color: lightcoral; height: 200px">1fr</div>
+        <div style="background-color: aqua; height: 200px">1fr</div>
+
+         <div style="background-color: lightcoral; height: 200px;">1fr</div>
+        <div style="background-color: aqua; height: 200px">1fr</div>
+        <div style="background-color: lightcoral; height: 200px">1fr</div>
+
+        
+
+    </div>
+</body>
+</html>

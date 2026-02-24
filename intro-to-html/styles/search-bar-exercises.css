@@ -1,0 +1,64 @@
+.search-bar {
+font-size: 16px;
+  border-width: 1px;
+  border-style: solid;
+  border-color: rgb(200, 200, 200);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 8px;
+    
+}
+
+
+.email-button {
+
+    font-size: 14px;
+    color: white;
+    background-color: rgb(33, 33, 255);
+ border-width: 1px;
+ border-style: solid;
+  border-color: rgb(200, 200, 200);
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 25px;
+  padding-right: 25px;
+  border-radius: 100px;
+}
+
+
+/* EXERCISE 4 */
+
+.logo-img {
+ width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 25px;
+  vertical-align: middle;
+  margin-right: 5px;
+
+}
+
+.tweet-search-bar {
+  font-size: 18px;
+  border: none;
+  width: 300px;
+  vertical-align: middle;
+
+}
+
+.tweet-button {
+background-color: rgb(29, 155, 240);
+  color: white;
+  border: none;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 16px;
+  padding-right: 16px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  vertical-align: middle;
+
+}

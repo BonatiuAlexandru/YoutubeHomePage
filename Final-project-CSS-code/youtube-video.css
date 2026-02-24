@@ -1,0 +1,153 @@
+
+
+      /* VIDEOS THUMBNAILS POSITIONING */
+
+      .thumbnail-row {
+
+        margin-bottom: 9px;
+        position: relative; /* the thing that we learned in CSS-position. We work only in the youtube image videos */
+
+
+      }
+
+      /* VIDEOS THUMBNAIL DETAILS */
+
+      .thumbnail {
+       width: 100%;
+      }
+
+       
+      /* .thumbnail { */
+        /* width: 300px; */
+        /* height: 300px; */
+        /* object-fit: cover; Tells the image to cover this width and height that we put and also gona keep the iamge's shape */
+        /* object-fit: contain; the image is gonna shrink till it's getting exactly the pixels from width height */
+        /* object-position: right; or left */
+        /* border-width: 3px; */
+        /* border-style: solid; */
+        /* border-color: red; */
+        /* If we let it like this we can see with the red border that the "contain" property can't get the full area because is shrinking that the image will be seeable */
+      /* } */
+      
+
+
+
+      /* ALL 6 VIDEOS GRID */
+
+      .video-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        column-gap: 16px;
+        row-gap: 20px;
+
+      }
+
+      /* THE FINAL LESSON */
+      /* Ww will use something named "MEDIA QUERY" */
+
+
+      /* How it works is when you get bellow 600px, the video grid will make the vids separate in 2 by 2 */
+      @media (max-width: 750px) {
+
+        .video-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+
+      @media (min-width: 751px) and (max-width: 999px) {
+
+        .video-grid {
+          grid-template-columns: 1fr 1fr 1fr;
+        }
+      }
+
+      @media (min-width: 1000px) {
+
+        .video-grid {
+          grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+      }
+    
+
+.video-preview {
+
+  cursor: pointer;
+  transition: background-color 0.6s ease;
+
+}
+
+.video-preview:hover {
+
+  background-color: rgba(0, 0, 0, 0.1);
+  border-radius: 3px;
+}
+
+
+          /* VIDEO INFO + CHANNEL PICTURE - WORKING WITH GRID */
+
+
+     .video-info-grid {
+
+            display: grid;
+            /* 50px - for the channel picture */
+            /* 1fr - for the info, to be on the remaining space */
+            grid-template-columns: 45px 1fr;
+          }
+
+
+      /* VIDEO DETAILS  */
+
+  
+
+    .video-title {
+
+        margin-top: 0;
+        font-size: 14px;
+        font-weight: 500; /* so here we can use bold. Bold = 700, but if we think is too black, we can use another number. */
+        line-height: 20px;
+        margin-bottom: 12px;
+    }
+
+
+    .video-author,
+    .video-stats {
+
+      font-size: 12px;
+      color: rgb(170, 170, 170);
+
+    }
+
+    .video-author {
+
+      margin-bottom: 3px;
+    }
+
+
+        /*VIDEO PROFILE IMAGES details */
+
+    .profile-picture {
+
+        /* width: 100%; This means the img is taking the 100% in the container */
+        width: 34px;
+        border-radius: 50px;
+    }
+
+
+    .video-time {
+
+      font-family: Roboto, Arial;
+      font-size: 12px;
+      font-weight: 500;
+      /* We could use here "padding-left" and ... the other three, but instead we use only a command and from there we can work: padding: 4px 5px 3px 2px; */
+      padding: 4px;
+      border-radius: 4px;
+      background-color: black;
+      color: white;
+      position: absolute; /* the thing that we learned in CSS-position. We work only in the youtube image videos */
+      bottom: 10px;
+      right: 8px;
+
+
+    }
+ 

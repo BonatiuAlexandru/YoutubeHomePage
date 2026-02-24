@@ -1,0 +1,19 @@
+ /* What I do now is that all the text in my site is gonna be Roboto. The Arial stuff is like a back up font. If Roboto can't load, Arial comes in */
+      
+      p {
+
+        font-family: Roboto, Arial ;
+        margin-top: 0;
+        margin-bottom: 0; 
+        
+
+      }
+
+      body {
+
+        margin: 0;
+        padding-top: 68px;
+        padding-left: 90px;
+        height: 800px;
+        background-color: rgb(250, 249, 248);
+      }

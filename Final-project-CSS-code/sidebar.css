@@ -1,0 +1,44 @@
+.sidebar {
+
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    top: 55px;
+    background-color: white;
+    width: 72px;
+    z-index: 101;
+    padding-top: 5px;
+
+}
+
+.sidebar-link {
+
+    background-color: white;
+    height: 72px;
+    margin-bottom: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* So we used justify-content and align-items before, but when we use flex-direction, those two switch and are used differently. I deleted them and write back */
+    flex-direction: column; /* to get our text bellow the images */
+    cursor: pointer;
+}
+
+.sidebar-link:hover {
+    background-color: rgb(235, 235, 235);
+}
+
+/* What we did bellow is reffering to every image that "sidebar-link" contain */
+
+.sidebar-link img {
+
+height: 24px;
+margin-bottom: 5px;
+
+}
+
+.sidebar-link div {
+
+    font-family: Roboto, Arial;
+    font-size: 10px;
+}

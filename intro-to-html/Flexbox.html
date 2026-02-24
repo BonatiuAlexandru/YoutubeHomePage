@@ -1,0 +1,94 @@
+<!-- Flexbox is similar to CSS Grid  (but it's more flexible)-->
+
+<!DOCTYPE html>
+
+<head>
+     <title>Flexbox practicing</title>
+</head>
+
+<body style="padding-bottom: 2000px;">
+<!-- Flex is only takeing as much space as it needs to, compared to CSS Grid . It's a FLEXIBLE BOX -->
+    <div style="
+        display: flex;
+        flex-direction: row;">
+
+        <div style="background-color: lightblue;">Div 1 text</div>
+
+        <div style="background-color: lightgreen;">Div 2 <p>text</p></div>
+    </div>
+
+    <div style="
+        margin-top: 30px;
+        display: flex;
+        flex-direction: row;">
+
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+<!-- The equivelent of grid in fbox -->
+        <div style="background-color: lightgreen; flex: 1;">flex 1</div>
+    </div>
+
+    <div style="
+        margin-top: 30px;
+        display: flex;
+        flex-direction: row;">
+
+<!-- The differnce between flexbox and grid is that we can change the order and we don't need to do more changes. We have flexible layouts -->
+    
+        <div style="background-color: lightblue; flex: 1;">flex 1</div>
+        <div style="background-color: lightgreen; width: 100px;">100px</div>
+        <div style="background-color: lightblue; flex: 2;">flex 2</div>
+
+    </div>
+
+    <div style="
+        margin-top: 30px;
+        height: 70px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: gray;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;">
+    
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+        <div style="background-color: lightgreen; width: 100px;">100px</div>
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+
+    </div>
+
+    <div style="
+        margin-top: 30px;
+        height: 70px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: gray;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;">
+    
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+        <div style="background-color: lightgreen; width: 100px;">100px</div>
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+
+    </div>
+
+     <div style="
+        margin-top: 30px;
+        height: 70px;
+        border-width: 1px;
+        border-style: solid;
+        border-color: gray;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;">
+
+        <!-- We use justify-content and align-items with START , END, CENTER -->
+    
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+        <div style="background-color: lightgreen; width: 100px;">100px</div>
+        <div style="background-color: lightblue; width: 100px;">100px</div>
+
+    </div>
+</body>
+</html>

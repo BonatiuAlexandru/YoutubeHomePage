@@ -1,0 +1,55 @@
+
+  p {
+    font-family: Roboto; /*folosim asta ca sa facem pt toate paragrafele acest font sau alte detaliile  */
+    /* This are named "SELECTORS". The idea is that, if you put the same detail in two places (like margin-bottom: 13px and in ither place the same thing but another value) first that will be executed is the selector with the name, in our example, p will be second, and video-title will be first */
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  .link-redparagraph-style {
+    margin-bottom: 50px;
+    font-size: 14px;
+    background-color: rgb(227, 65, 64);
+    color: white;
+    text-align: center;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+
+  .span-example {
+    color: red;
+  }
+
+  .span-example:hover {
+    text-decoration: underline;
+  }
+
+  .shop-link {
+    cursor: pointer;
+  }
+
+  .shop-link:hover {
+    text-decoration: underline;
+  }
+
+  .video-title {
+    font-family: Roboto; /*font*/
+    font-size: 20px;
+    font-weight: bold; /* You but BOLD like in word or other aplications*/
+    font-style: italic;
+    text-align: left; /* Aliniere text in centru sau nu */
+    width: 300px; /* We set a width to force the test to another lign. Working with text is actually good to work with "width" */
+    line-height: 24px;
+    margin-bottom: 5px;
+  }
+
+  .video-stats {
+    font-size: 14px;
+    color: rgb(96, 96, 96);
+    margin-top: 0;
+  }
+
+  .how-to-space-between-words {
+    margin-left: 20px;
+  }
+

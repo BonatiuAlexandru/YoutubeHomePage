@@ -1,0 +1,266 @@
+.header {
+
+    height: 55px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+
+    /* If we let it like this, we can see that the header is transparent  */
+
+    background-color: white;
+
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(232, 232, 232);
+
+    /* We put the "z-index" because, without it, the images will be in fronyt of the header when we scroll. The idea is that in our html, the header part is first, than the div for the thumbnail and ... . The rule is that, the lower div is getting a bigger z index, so we need to just put another z index for th things we want to come first. We put 100 just to not make problems in the future with other stuff we add  */
+
+    z-index: 100;
+}
+
+.left-section {
+    
+    display: flex;
+    align-items: center;
+
+}
+
+.middle-section {
+    
+    flex: 1;
+    margin-left: 60px;
+    margin-right: 35px;
+    /* What this does is that the search bar it's gonna flex, depending on how we are shrinking the window. So we put a max to that. At some point it's not gonna felx anymore */
+    max-width: 500px; 
+
+    display: flex;
+    align-items: center;
+
+
+}
+
+.right-section {
+
+    width: 85px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;  
+    margin-right: 28px; 
+    
+    flex-shrink: 0;
+}
+
+.hamburger-menu {
+
+height: 25px;
+margin-left: 17px;
+margin-right: 28px;
+padding: 8px;        
+border-radius: 50%;
+transition: background-color 0.15s ease;
+
+cursor: pointer;
+
+}
+
+.hamburger-menu:hover {
+
+    background-color: rgba(0, 0, 0, 0.1);;
+}
+
+.youtube-logo {
+
+    height: 20px;
+    cursor: pointer;
+
+}
+
+.search-bar {
+
+    flex: 1;
+    height: 35px;
+    padding-left: 10px;
+    font-size: 16px;
+    /* border-width: 1px;
+    border-style: solid;
+    border-color: rgb(67, 67, 67); */
+    /* This is a shortcut for what is before */
+    border: 1px solid rgb(67, 67, 67);
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-shadow: inset 1px 2px 3px rgba(0 0 0  0.05); /* It puts a shadow inside the search bar */
+    width: 0; /* we put flex 1, and the bar itself already had a width by default. We just put that default value on off */
+
+
+}
+
+.search-bar::placeholder {
+
+    font-family: Roboto,Arial;
+    font-size: 14px;
+}
+
+.search-button {
+
+    height: 39px;
+    width: 37px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(67, 67, 67);
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: inset 1px 2px 3px rgba(0 0 0  0.05); 
+    background-color: rgb(245, 244, 244);
+    margin-right: 15px;
+
+    transition: background-color 0.15s ease;
+    cursor: pointer;
+
+    position: relative;
+
+}
+
+
+.search-button:hover {
+
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.search-button,
+.voice-search-button,
+.notifications {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+.search-button .tooltip,
+.voice-search-button .tooltip,
+.notifications .tooltip {
+
+    font-family: Roboto,Arial;
+    position: absolute;
+    
+    background-color: gray;
+    color: white;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-bottom: 4px;
+    padding-top: 4px;
+    border-radius: 2px; 
+    font-size: 12px;
+    bottom: -30px;
+    right: 5;
+    left: 0.1;
+    opacity: 0;
+    transition: opacity 0.20s;
+
+    /* When we go on the search button, we can see the word search appear. In this case, when we get out of the search button, we want that "search" word to disappear. When we go on the word, we can see that he is still there. With this function we make that disappear */
+    pointer-events: none;
+    /* Preventing the text from wrapping around */
+    white-space: nowrap;
+
+}
+
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.notifications:hover .tooltip {
+
+    opacity: 1;
+
+}
+
+.search-icon {
+
+  height: 22px;
+  width: 20px;
+ 
+
+}
+
+.voice-search-button {
+    height: 39px;
+    width: 36px;
+    border-width: 1px;
+    border-style: solid;
+    border-color: rgb(67, 67, 67);
+    border-radius: 20px;
+    background-color: rgb(245, 244, 244);
+    border: none;
+
+    transition: background-color 0.15s ease;
+    cursor: pointer;
+
+}
+
+
+.voice-search-button:hover {
+
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+
+.voice-search-icon {
+
+    height: 32px;
+  width: 25px;
+  margin-top: 3px;
+  margin-left: -0.80px;
+}
+
+.notifications-icon {
+
+height: 26px;
+transition: background-color 0.15s ease;
+cursor: pointer;
+
+}
+
+
+.notifications-icon:hover {
+
+    background-color: rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    
+}
+
+.notifications-icon-container {
+
+    position: relative;
+}
+
+.notifications-count {
+    position: absolute;
+    top: -1px;
+    right: -3px;
+    background-color: rgb(224, 9, 9);
+    color: white;
+    font-family: Roboto,Arial;
+    font-size: 11px;
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-bottom: 2px;
+    padding-top: 2px;
+    border-radius: 19px;
+    cursor: pointer;
+}
+
+.current-user-picture {
+
+    height: 33px;
+
+border-radius: 16px;
+cursor: pointer;
+
+
+}

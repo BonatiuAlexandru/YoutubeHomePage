@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <link rel="icon" href="Images/YoutubeBlack2.0.png" />
+    <title>YouTube.com 2.0</title>
+    <link rel="stylesheet" href="Final-project-CSS-code/youtube-video.css" />
+    <link rel="stylesheet" href="Final-project-CSS-code/youtube-header.css" />
+    <link rel="stylesheet" href="Final-project-CSS-code/youtube-general.css" />
+    <link rel="stylesheet" href="Final-project-CSS-code/sidebar.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="header">
+      <div class="left-section">
+        <img
+          class="hamburger-menu"
+          src="Header-photos/hamburger-menu.svg"
+          alt=""
+        />
+        <a href="http://127.0.0.1:5500/youtube.html">
+          <img
+            class="youtube-logo"
+            src="Header-photos/youtube-logo.svg"
+            alt=""
+          />
+        </a>
+      </div>
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search" id="" />
+        <button class="search-button">
+          <img
+            class="search-icon"
+            src="../Header-photos/search-icon.svg"
+            alt=""
+          />
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img
+            class="voice-search-icon"
+            src="../Header-photos/voice-search-icon.svg"
+            alt=""
+          />
+
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+      <div class="right-section">
+        <div class="notifications-icon-container">
+          <div class="notifications">
+            <img
+              class="notifications-icon"
+              src="Header-photos/notifications.svg"
+              alt=""
+            />
+
+            <div class="tooltip">Notifications</div>
+          </div>
+
+          <div class="notifications-count">9</div>
+        </div>
+
+        <img
+          class="current-user-picture"
+          src="Header-photos/Profile-picture-MY-youtube.jpg"
+          alt=""
+        />
+      </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="sidebar-link">
+        <img src="Sidebar-images/home.svg" alt="" />
+
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Sidebar-images/explore.svg" alt="" />
+
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Sidebar-images/subscriptions.svg" alt="" />
+
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Sidebar-images/originals.svg" alt="" />
+
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Sidebar-images/youtube-music.svg" alt="" />
+
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="Sidebar-images/library.svg" alt="" />
+
+        <div>Library</div>
+      </div>
+    </div>
+
+    <!-- -------------------------------------------- -->
+    <!-- LEARNING "DIV" ELEMENT  -->
+    <!-- --------------------------------------- -->
+
+    <!-- What is cool about "div" is that it is like a box. You can put text, but could put images and other stuff in it. So if you want, for example to make a youtube vid, with the image and the texts bellow, you can put all of them together in div -->
+
+    <!-- Semantic elements = same as <div> but it's having meaning to screen readers to understand more easily what is the code about. For example "header", "main" , "section" -->
+    <main>
+      <!-- 1 VIDEO -->
+
+      <section class="video-grid">
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=G3e-cpL7ofc&t=23242s&pp=ygVTIEhUTUwgJiBDU1MgRnVsbCBDb3Vyc2UgLSBCZWdpbm5lciB0byBQcm8gIFN1cGVyU2ltcGxlRGV2ICAxNk0gdmlld3MgwrcgMyB5ZWFycyBhZ28%3D"
+            >
+              <img
+                class="thumbnail"
+                src="Images/Html & CSS course.avif"
+                alt=""
+              />
+            </a>
+            <a
+              href="https://www.youtube.com/watch?v=G3e-cpL7ofc&t=23242s&pp=ygVTIEhUTUwgJiBDU1MgRnVsbCBDb3Vyc2UgLSBCZWdpbm5lciB0byBQcm8gIFN1cGVyU2ltcGxlRGV2ICAxNk0gdmlld3MgwrcgMyB5ZWFycyBhZ28%3D"
+            >
+              <div class="video-time">6:31:23</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                HTML & CSS Full Course - Beginner to Pro
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">SuperSimpleDev</p>
+              <p class="video-stats">16M views &#183; 3 years ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2 VIDEO  -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=r2pjsdTdHTU">
+              <img class="thumbnail" src="Images/Fifa.avif" alt="" />
+            </a>
+
+            <a href="https://www.youtube.com/watch?v=r2pjsdTdHTU">
+              <div class="video-time">14:20</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-2.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                ALL CONFIRMED TRANSFERS NEWS WINTER 2026!✅😢 ft. THURAM, GAVI,
+                TONEY...etc
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">Barsuk7 FIFA</p>
+              <p class="video-stats">408 views &#183; 4 hours agoo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 VIDEO  -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=cgS-Qbm30cQ&pp=ygVeIElPQkFHRyAtIExlYWd1ZSBPZiBMZWdlbmRzIE1PTUVOVEUgMTEgIENyZWF0aXZlTW9ua2V5ekFybXkgIDczOCBLIGRlIHZpemlvbsSDcmkgwrcgYWN1bSAzIGFuaQ%3D%3D"
+            >
+              <img class="thumbnail" src="Images/IObagg.avif" alt="" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=cgS-Qbm30cQ&pp=ygVeIElPQkFHRyAtIExlYWd1ZSBPZiBMZWdlbmRzIE1PTUVOVEUgMTEgIENyZWF0aXZlTW9ua2V5ekFybXkgIDczOCBLIGRlIHZpemlvbsSDcmkgwrcgYWN1bSAzIGFuaQ%3D%3D"
+            >
+              <div class="video-time">1:13:97</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-3.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">IOBAGG - League Of Legends MOMENTE 11</p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">CreativeMonkeyzArmy</p>
+              <p class="video-stats">738 K de vizionări &#183; acum 3 ani</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 VIDEO -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=9iLq7Pjgyc8&pp=ygU2TVkgRklSU1QgVElNRSBQTEFZSU5HIFRIRSBEUkFGVCB8IFRIRSBVTFRJTUFURSBURUFNICM2"
+            >
+              <img class="thumbnail" src="Images/Miniminter.avif" alt="" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=9iLq7Pjgyc8&pp=ygU2TVkgRklSU1QgVElNRSBQTEFZSU5HIFRIRSBEUkFGVCB8IFRIRSBVTFRJTUFURSBURUFNICM2"
+            >
+              <div class="video-time">21:28</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-4.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                MY FIRST TIME PLAYING THE DRAFT | THE ULTIMATE TEAM #6
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">MM7Games</p>
+              <p class="video-stats">10 K views &#183; 1 hour ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5 VIDEO  -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=ICNtItWYMNE&pp=ygUtRG91YmxlIFlvdXIgTW9uZXkgRXZlcnkgRXhwbG9zaW9uIFlvdSBTdXJ2aXZl"
+            >
+              <img class="thumbnail" src="Images/MrBeastGaming.avif" alt="" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=ICNtItWYMNE&pp=ygUtRG91YmxlIFlvdXIgTW9uZXkgRXZlcnkgRXhwbG9zaW9uIFlvdSBTdXJ2aXZl"
+            >
+              <div class="video-time">25:40</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-5.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                Double Your Money Every Explosion You Survive
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">MrBeast Gaming</p>
+              <p class="video-stats">795 K views &#183; 3 hours agoo</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 VIDEO  -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=pO_pD2GENGo&pp=ygUdIEkgQ29va2VkIEFnYWluc3QgVW5jbGUgUm9nZXI%3D"
+            >
+              <img class="thumbnail" src="Images/Cooking.avif" alt="" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=pO_pD2GENGo&pp=ygUdIEkgQ29va2VkIEFnYWluc3QgVW5jbGUgUm9nZXI%3D"
+            >
+              <div class="video-time">41:07</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/Creator-im-6.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">I Cooked Against Uncle Roger</p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">Nick DiGiovanni</p>
+              <p class="video-stats">14M views &#183; 2 years ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 7 VIDEO -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a
+              href="https://www.youtube.com/watch?v=uSuEdw6HAFE&pp=0gcJCQMKAYcqIYzv"
+            >
+              <img class="thumbnail" src="Images/Surviving.avif" alt="" />
+            </a>
+
+            <a
+              href="https://www.youtube.com/watch?v=uSuEdw6HAFE&pp=0gcJCQMKAYcqIYzv"
+            >
+              <div class="video-time">33:09</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img
+                class="profile-picture"
+                src="Images/OutdoorBoys.jpg"
+                alt=""
+              />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                Camping in Arctic Circle with No Tent (-26 Degrees)
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">Outdoor Boys</p>
+              <p class="video-stats">19M views &#183; 6 months ago</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 8 VIDEO -->
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=CF2xjP83yVo">
+              <img class="thumbnail" src="Images/KillCount It.avif" alt="" />
+            </a>
+
+            <a href="https://www.youtube.com/watch?v=CF2xjP83yVo">
+              <div class="video-time">15:59</div>
+            </a>
+          </div>
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src="Images/Dead meat.jpg" alt="" />
+            </div>
+            <div class="video-info">
+              <!-- "type" gives as the text search bar-->
+              <!-- <input type="checkbar"> ----- Gives a checkbox -->
+
+              <p class="video-title">
+                Stephen King's IT (1990 Miniseries) [PART 1 of 2] KILL COUNT
+              </p>
+
+              <!-- p - is an example of "BLOCK ELEMENT" (takes out the entire line)-->
+              <!-- img, input - are an example of "INLINE-BLOCK ELEMENT " (another element can go near beside them) -->
+              <!-- text elements, like "strong" - "INLINE ELEMENTS" -->
+              <p class="video-author">Dead Meat</p>
+              <p class="video-stats">13M views &#183; 8 years ago</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

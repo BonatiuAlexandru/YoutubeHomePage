@@ -1,0 +1,112 @@
+
+      /* What I do now is that all the text in my site is gonna be Roboto. The Arial stuff is like a back up font. If Roboto can't load, Arial comes in */
+      
+      p {
+
+        font-family: Roboto, Arial ;
+        margin-top: 0;
+        margin-bottom: 0; 
+        
+
+      }
+      
+      
+      .search-bar {
+
+        display: block;
+        
+      }
+
+/* The WHOLE CAPSULE OF THE VIDEO */
+
+      .video-preview {
+        width: 300px; /* in this case, we can use INSPECT to see what happened when we use "DIV" */
+        display: inline-block;
+        vertical-align: top;
+        margin-right: 7px;
+        margin-top: 10px;
+      }
+
+
+
+
+      /* VIDEOS THUMBNAILS POSITIONING */
+
+      .thumbnail-row {
+
+        margin-bottom: 12px;
+
+      }
+
+      /* VIDEOS THUMBNAIL DETAILS */
+
+      .thumbnail {
+        width: 300px;
+        display: block; /* makes (the image in this case) take the full road to himself. We can use inline-block */ 
+      }
+
+       
+      /* .thumbnail { */
+        /* width: 300px; */
+        /* height: 300px; */
+        /* object-fit: cover; Tells the image to cover this width and height that we put and also gona keep the iamge's shape */
+        /* object-fit: contain; the image is gona shrink till it's getting exactly the pixels from width height */
+        /* object-position: right; or left */
+        /* border-width: 3px; */
+        /* border-style: solid; */
+        /* border-color: red; */
+        /* If we let it like this we can see with the red border that the "contain" property can't get the full area because is shrinking that the image will be seeable */
+      /* } */
+      
+   
+
+      /* VIDEO DETAILS  */
+
+    .video-info {
+        display: inline-block;
+        width: 200px;
+
+
+    }
+
+    .video-title {
+
+        margin-top: 0;
+        font-size: 14px;
+        font-weight: 500; /* so here we can use bold. Bold = 700, but if we think is too black, we can use another number. */
+        line-height: 20px;
+        margin-bottom: 12px;
+    }
+
+
+    .video-author,
+    .video-stats {
+
+      font-size: 12px;
+      color: rgb(170, 170, 170);
+
+    }
+
+    .video-author {
+
+      margin-bottom: 3px;
+    }
+
+
+    /* VIDEO PROFILE IMAGES positions */
+
+    .channel-picture {
+
+        display: inline-block;
+        width: 42px;
+        vertical-align: top;
+    }
+
+        /*VIDEO PROFILE IMAGES details */
+
+    .profile-picture {
+
+        /* width: 100%; This means the img is taking the 100% in the container */
+        width: 34px;
+        border-radius: 50px;
+    }

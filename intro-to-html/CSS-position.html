@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>CSS-Positions-Practice</title>
+  </head>
+  <body style="height: 3000px; padding-top: 60px">
+    <!-- In this div we will help ourselves, while scrolling on the page, to keep the header like it is on youtube. (search bar, the buttons) -->
+    <div
+      style="
+        background-color: black;
+        color: white;
+        position: fixed;
+        /* We have here 4 ways of working */
+        top: 10px; /*it's 10 px distance between the top and the div we have*/
+        left: 0px;
+        right: 0px; /* and we have bottom */
+
+        /* We can use this too */
+
+        height: 50px;
+      "
+    >
+      header
+    </div>
+
+    <div
+      style="
+        background-color: lightblue;
+        height: 200px;
+        width: 200px;
+        position: static;
+      "
+    >
+      1
+    </div>
+
+    <div style="background-color: lightpink; height: 200px; width: 200px">
+      2
+    </div>
+
+    <!-- Another lesson that I didn't write anymore is "z-index". This helps by telling which font is appearing first. For example, on the vids we have the time of the video. That think we will gonna put on the image we have. But if we want to put something else too on the time of the youtube image, we will use "z-index to appear in front" -->
+    <!-- We have position "absolute" and "relative" that I'm gonna use directly to the main code -->
+    <!-- Position relative helps to work only with a image or a part of the site. For example, for the notifications image, if we want to put the red number circle, we work with "relative" -->
+  </body>
+</html>
